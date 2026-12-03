@@ -1,0 +1,700 @@
+Unity Editor version:    6000.6.11f1 (34837772f4f8)
+Branch:                  6000.6/staging
+Build type:              Release
+Batch mode:              NO
+System name:             Linux
+Distro version:          #1 SMP PREEMPT_DYNAMIC Fri, 27 Nov 2026 07:43:35 +0000
+Kernel version:          7.3.6-3-cachyos
+Architecture:            x86_64
+Window Protocol:         Wayland (XWayland)
+Available memory:        31800 MB
+Date:                    2026-12-03T17:47:16Z
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 326)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 328)
+VBCSCompiler prewarm took 4.90 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-roman" at "2026-12-03T17:47:16.135398Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.19.0'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-roman"
+[Licensing::IpcConnector] LicenseClient-roman channel disconnected successfully.
+[Licensing::IpcConnector] Channel LicenseClient-roman-1.19.0 doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 334)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-roman-1.19.0" at "2026-12-03T17:47:16.179076Z"
+[SignatureVerifier] Application signature verification not supported on this platform.
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              37ee8fab991e4ad284502b91af7a4feb
+  Correlation Id:          9f45f979b758fb1d3ba05f2f25e953d2
+  External correlation Id: 6039286800823925221
+  Machine Id:              tEQaKR+mR7PfxOhekK3ICx8GQ5A=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-roman-1.19.0" (connect: 0.04s, validation: 0.00s, handshake: 0.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-roman-1.19.0-notifications" at "2026-12-03T17:47:16.181205Z"
+[Licensing::Module] Connected to LicensingClient (PId: 334, launch time: 0.00, total connection time: 0.04s)
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token 2BaCNyewuP...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 7972657010073-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.05s
+Selected window backend: (null) 
+Desktop is 1920 x 1080 @ 60 Hz
+Initialize udev device monitor.
+
+COMMAND LINE ARGUMENTS:
+/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Unity
+-projectpath
+/home/roman/jindroman 1
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-roman
+-hubSessionId
+384465c6-403b-414b-b560-920a78e41e15
+-accessToken
+2BaCNyewuPXcYENCzzg34SiMGWyd77hsSvKa2xpbB3s007f
+Successfully changed project path to: /home/roman/jindroman 1
+/home/roman/jindroman 1
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [139925890365696]  Target information:
+
+Player connection [139925890365696]  * "[IP] 192.168.100.109 [Port] 55504 [Flags] 2 [Guid] 3746424155 [EditorId] 3746424155 [Version] 1048832 [Id] LinuxEditor(16,192.168.100.109) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [139925890365696]  * "[IP] 172.19.0.1 [Port] 55504 [Flags] 2 [Guid] 3746424155 [EditorId] 3746424155 [Version] 1048832 [Id] LinuxEditor(16,192.168.100.109) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [139925890365696]  * "[IP] 172.18.0.1 [Port] 55504 [Flags] 2 [Guid] 3746424155 [EditorId] 3746424155 [Version] 1048832 [Id] LinuxEditor(16,192.168.100.109) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [139925890365696]  * "[IP] 172.17.0.1 [Port] 55504 [Flags] 2 [Guid] 3746424155 [EditorId] 3746424155 [Version] 1048832 [Id] LinuxEditor(16,192.168.100.109) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+
+Player connection [139925890365696] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [139925890365696] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 149efc98a0d4f052975cc81be8d665bb
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052624
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+[Package Manager] Connected to IPC stream "Upm-302" after 0.1 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Launching Unity Data Store - /home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/Unity.DataStore 
+Unity Data Store artifact dir = Library/DataStore, working dir = /home/roman/jindroman 1Active build profile path: `Assets/Settings/Build Profiles/Linux.asset`
+Unity Data Store running and initialised
+Got setting from build profile YAML, name `m_BuildTarget`, value `24`
+Got setting from build profile YAML, name `m_Subtarget`, value `2`
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.11f1 (34837772f4f8)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path /home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path /home/roman/jindroman 1/Assets
+kGfxThreadingModeSplitJobs is not supported on OpenGL Core. Reverting to kGfxThreadingModeDirect instead.
+GfxDevice: creating device client; kGfxThreadingModeDirect
+GLX Extensions: GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_visual_info GLX_EXT_visual_rating GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGI_swap_control GLX_EXT_swap_control GLX_EXT_buffer_age GLX_ARB_create_context GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_NV_copy_image GLX_NV_copy_buffer GLX_EXT_create_context_es_profile GLX_EXT_create_context_es2_profile GLX_ARB_create_context_no_error GLX_ARB_create_context_robustness GLX_ARB_context_flush_control 
+Renderer: NVIDIA GeForce RTX 5060/PCIe/SSE2
+Vendor:   NVIDIA Corporation
+Version:  4.5.0 NVIDIA 620.73.04
+GLES:     0
+ GL_AMD_multi_draw_indirect GL_AMD_seamless_cubemap_per_texture GL_AMD_vertex_shader_viewport_index GL_AMD_vertex_shader_layer GL_ARB_arrays_of_arrays GL_ARB_base_instance GL_ARB_bindless_texture GL_ARB_blend_func_extended GL_ARB_buffer_storage GL_ARB_clear_buffer_object GL_ARB_clear_texture GL_ARB_clip_control GL_ARB_color_buffer_float GL_ARB_compressed_texture_pixel_storage GL_ARB_conservative_depth GL_ARB_compute_shader GL_ARB_compute_variable_group_size GL_ARB_conditional_render_inverted GL_ARB_copy_buffer GL_ARB_copy_image GL_ARB_cull_distance GL_ARB_debug_output GL_ARB_depth_buffer_float GL_ARB_depth_clamp GL_ARB_depth_texture GL_ARB_derivative_control GL_ARB_direct_state_access GL_ARB_draw_buffers GL_ARB_draw_buffers_blend GL_ARB_draw_indirect GL_ARB_draw_elements_base_vertex GL_ARB_draw_instanced GL_ARB_enhanced_layouts GL_ARB_ES2_compatibility GL_ARB_ES3_compatibility GL_ARB_ES3_1_compatibility GL_ARB_ES3_2_compatibility GL_ARB_explicit_attrib_location GL_ARB_explicit_uniform_location GL_ARB_fragmen
+t_coord_conventions GL_ARB_fragment_layer_viewport GL_ARB_fragment_program GL_ARB_fragment_program_shadow GL_ARB_fragment_shader GL_ARB_fragment_shader_interlock GL_ARB_framebuffer_no_attachments GL_ARB_framebuffer_object GL_ARB_framebuffer_sRGB GL_ARB_geometry_shader4 GL_ARB_get_program_binary GL_ARB_get_texture_sub_image GL_ARB_gl_spirv GL_ARB_gpu_shader5 GL_ARB_gpu_shader_fp64 GL_ARB_gpu_shader_int64 GL_ARB_half_float_pixel GL_ARB_half_float_vertex GL_ARB_imaging GL_ARB_indirect_parameters GL_ARB_instanced_arrays GL_ARB_internalformat_query GL_ARB_internalformat_query2 GL_ARB_invalidate_subdata GL_ARB_map_buffer_alignment GL_ARB_map_buffer_range GL_ARB_multi_bind GL_ARB_multi_draw_indirect GL_ARB_multisample GL_ARB_multitexture GL_ARB_occlusion_query GL_ARB_occlusion_query2 GL_ARB_parallel_shader_compile GL_ARB_pipeline_statistics_query GL_ARB_pixel_buffer_object GL_ARB_point_parameters GL_ARB_point_sprite GL_ARB_polygon_offset_clamp GL_ARB_post_depth_coverage GL_ARB_program_interface_query GL_ARB_provoki
+ng_vertex GL_ARB_query_buffer_object GL_ARB_robust_buffer_access_behavior GL_ARB_robustness GL_ARB_sample_locations GL_ARB_sample_shading GL_ARB_sampler_objects GL_ARB_seamless_cube_map GL_ARB_seamless_cubemap_per_texture GL_ARB_separate_shader_objects GL_ARB_shader_atomic_counter_ops GL_ARB_shader_atomic_counters GL_ARB_shader_ballot GL_ARB_shader_bit_encoding GL_ARB_shader_clock GL_EXT_shader_realtime_clock GL_ARB_shader_draw_parameters GL_ARB_shader_group_vote GL_ARB_shader_image_load_store GL_ARB_shader_image_size GL_ARB_shader_objects GL_ARB_shader_precision GL_ARB_shader_storage_buffer_object GL_ARB_shader_subroutine GL_ARB_shader_texture_image_samples GL_ARB_shader_texture_lod GL_ARB_shading_language_100 GL_ARB_shader_viewport_layer_array GL_ARB_shading_language_420pack GL_ARB_shading_language_include GL_ARB_shading_language_packing GL_ARB_shadow GL_ARB_sparse_buffer GL_ARB_sparse_texture GL_ARB_sparse_texture2 GL_ARB_sparse_texture_clamp GL_ARB_spirv_extensions GL_ARB_stencil_texturing GL_ARB_sync GL
+_ARB_tessellation_shader GL_ARB_texture_barrier GL_ARB_texture_border_clamp GL_ARB_texture_buffer_object GL_ARB_texture_buffer_object_rgb32 GL_ARB_texture_buffer_range GL_ARB_texture_compression GL_ARB_texture_compression_bptc GL_ARB_texture_compression_rgtc GL_ARB_texture_cube_map GL_ARB_texture_cube_map_array GL_ARB_texture_env_add GL_ARB_texture_env_combine GL_ARB_texture_env_crossbar GL_ARB_texture_env_dot3 GL_ARB_texture_filter_anisotropic GL_ARB_texture_filter_minmax GL_ARB_texture_float GL_ARB_texture_gather GL_ARB_texture_mirror_clamp_to_edge GL_ARB_texture_mirrored_repeat GL_ARB_texture_multisample GL_ARB_texture_non_power_of_two GL_ARB_texture_query_levels GL_ARB_texture_query_lod GL_ARB_texture_rectangle GL_ARB_texture_rg GL_ARB_texture_rgb10_a2ui GL_ARB_texture_stencil8 GL_ARB_texture_storage GL_ARB_texture_storage_multisample GL_ARB_texture_swizzle GL_ARB_texture_view GL_ARB_timer_query GL_ARB_transform_feedback2 GL_ARB_transform_feedback3 GL_ARB_transform_feedback_instanced GL_ARB_transform_fee
+dback_overflow_query GL_ARB_transpose_matrix GL_ARB_uniform_buffer_object GL_ARB_vertex_array_bgra GL_ARB_vertex_array_object GL_ARB_vertex_attrib_64bit GL_ARB_vertex_attrib_binding GL_ARB_vertex_buffer_object GL_ARB_vertex_program GL_ARB_vertex_shader GL_ARB_vertex_type_10f_11f_11f_rev GL_ARB_vertex_type_2_10_10_10_rev GL_ARB_viewport_array GL_ARB_window_pos GL_ATI_draw_buffers GL_ATI_texture_float GL_ATI_texture_mirror_once GL_S3_s3tc GL_EXT_texture_env_add GL_EXT_abgr GL_EXT_bgra GL_EXT_bindable_uniform GL_EXT_blend_color GL_EXT_blend_equation_separate GL_EXT_blend_func_separate GL_EXT_blend_minmax GL_EXT_blend_subtract GL_EXT_compiled_vertex_array GL_EXT_Cg_shader GL_EXT_depth_bounds_test GL_EXT_direct_state_access GL_EXT_draw_buffers2 GL_EXT_draw_instanced GL_EXT_draw_range_elements GL_EXT_fog_coord GL_EXT_framebuffer_blit GL_EXT_framebuffer_multisample GL_EXTX_framebuffer_mixed_formats GL_EXT_framebuffer_multisample_blit_scaled GL_EXT_framebuffer_object GL_EXT_framebuffer_sRGB GL_EXT_geometry_shader4 G
+L_EXT_gpu_program_parameters GL_EXT_gpu_shader4 GL_EXT_multi_draw_arrays GL_EXT_multiview_texture_multisample GL_EXT_multiview_timer_query GL_EXT_packed_depth_stencil GL_EXT_packed_float GL_EXT_packed_pixels GL_EXT_pixel_buffer_object GL_EXT_point_parameters GL_EXT_polygon_offset_clamp GL_EXT_post_depth_coverage GL_EXT_provoking_vertex GL_EXT_raster_multisample GL_EXT_rescale_normal GL_EXT_secondary_color GL_EXT_separate_shader_objects GL_EXT_separate_specular_color GL_EXT_shader_image_load_formatted GL_EXT_shader_image_load_store GL_EXT_shader_integer_mix GL_EXT_shadow_funcs GL_EXT_sparse_texture2 GL_EXT_stencil_two_side GL_EXT_stencil_wrap GL_EXT_texture3D GL_EXT_texture_array GL_EXT_texture_buffer_object GL_EXT_texture_compression_dxt1 GL_EXT_texture_compression_latc GL_EXT_texture_compression_rgtc GL_EXT_texture_compression_s3tc GL_EXT_texture_cube_map GL_EXT_texture_edge_clamp GL_EXT_texture_env_combine GL_EXT_texture_env_dot3 GL_EXT_texture_filter_anisotropic GL_EXT_texture_filter_minmax GL_EXT_texture
+_integer GL_EXT_texture_lod GL_EXT_texture_lod_bias GL_EXT_texture_mirror_clamp GL_EXT_texture_object GL_EXT_texture_shadow_lod GL_EXT_texture_shared_exponent GL_EXT_texture_sRGB GL_EXT_texture_sRGB_R8 GL_EXT_texture_sRGB_decode GL_EXT_texture_storage GL_EXT_texture_swizzle GL_EXT_timer_query GL_EXT_transform_feedback2 GL_EXT_vertex_array GL_EXT_vertex_array_bgra GL_EXT_vertex_attrib_64bit GL_EXT_window_rectangles GL_EXT_x11_sync_object GL_EXT_import_sync_object GL_NV_robustness_video_memory_purge GL_IBM_rasterpos_clip GL_IBM_texture_mirrored_repeat GL_KHR_context_flush_control GL_KHR_debug GL_EXT_memory_object GL_EXT_memory_object_fd GL_NV_memory_object_sparse GL_KHR_parallel_shader_compile GL_KHR_no_error GL_KHR_robust_buffer_access_behavior GL_KHR_robustness GL_EXT_semaphore GL_EXT_semaphore_fd GL_NV_timeline_semaphore GL_KHR_shader_subgroup GL_KTX_buffer_region GL_NV_alpha_to_coverage_dither_control GL_NV_bindless_multi_draw_indirect GL_NV_bindless_multi_draw_indirect_count GL_NV_bindless_texture GL_NV_b
+lend_equation_advanced GL_NV_blend_equation_advanced_coherent GL_NVX_blend_equation_advanced_multi_draw_buffers GL_NV_blend_minmax_factor GL_NV_blend_square GL_NV_clip_space_w_scaling GL_NV_command_list GL_NV_compute_program5 GL_NV_compute_shader_derivatives GL_NV_conditional_render GL_NV_conservative_raster GL_NV_conservative_raster_dilate GL_NV_conservative_raster_pre_snap GL_NV_conservative_raster_pre_snap_triangles GL_NV_conservative_raster_underestimation GL_NV_copy_depth_to_color GL_NV_copy_image GL_NV_depth_buffer_float GL_NV_depth_clamp GL_NV_draw_texture GL_NV_draw_vulkan_image GL_NV_ES1_1_compatibility GL_NV_ES3_1_compatibility GL_NV_explicit_multisample GL_NV_feature_query GL_NV_fence GL_NV_fill_rectangle GL_NV_float_buffer GL_NV_fog_distance GL_NV_fragment_coverage_to_color GL_NV_fragment_program GL_NV_fragment_program_option GL_NV_fragment_program2 GL_NV_fragment_shader_barycentric GL_NV_fragment_shader_interlock GL_NV_framebuffer_mixed_samples GL_NV_framebuffer_multisample_coverage GL_NV_geomet
+ry_shader4 GL_NV_geometry_shader_passthrough GL_NV_gpu_program4 GL_NV_internalformat_sample_query GL_NV_gpu_program4_1 GL_NV_gpu_program5 GL_NV_gpu_program5_mem_extended GL_NV_gpu_program_fp64 GL_NV_gpu_program_multiview GL_NV_gpu_shader5 GL_NV_half_float GL_NV_light_max_exponent GL_NV_memory_attachment GL_NV_mesh_shader GL_NV_multisample_coverage GL_NV_multisample_filter_hint GL_NV_occlusion_query GL_NV_packed_depth_stencil GL_NV_parameter_buffer_object GL_NV_parameter_buffer_object2 GL_NV_path_rendering GL_NV_path_rendering_shared_edge GL_NV_pixel_data_range GL_NV_point_sprite GL_NV_primitive_restart GL_NV_primitive_shading_rate GL_NV_query_resource GL_NV_query_resource_tag GL_NV_register_combiners GL_NV_register_combiners2 GL_NV_representative_fragment_test GL_NV_sample_locations GL_NV_sample_mask_override_coverage GL_NV_scissor_exclusive GL_NV_shader_atomic_counters GL_NV_shader_atomic_float GL_NV_shader_atomic_float64 GL_NV_shader_atomic_fp16_vector GL_NV_shader_atomic_int64 GL_NV_shader_buffer_load GL_
+NV_shader_storage_buffer_object GL_NV_shader_subgroup_partitioned GL_NV_shader_texture_footprint GL_NV_shading_rate_image GL_NV_stereo_view_rendering GL_NV_texgen_reflection GL_NV_texture_barrier GL_NV_texture_compression_vtc GL_NV_texture_dirty_tile_map GL_NV_texture_env_combine4 GL_NV_texture_multisample GL_NV_texture_rectangle GL_NV_texture_rectangle_compressed GL_NV_texture_shader GL_NV_texture_shader2 GL_NV_texture_shader3 GL_NV_transform_feedback GL_NV_transform_feedback2 GL_NV_uniform_buffer_unified_memory GL_NV_uniform_buffer_std430_layout GL_NV_vdpau_interop GL_NV_vdpau_interop2 GL_NV_vertex_array_range GL_NV_vertex_array_range2 GL_NV_vertex_attrib_integer_64bit GL_NV_vertex_buffer_unified_memory GL_NV_vertex_program GL_NV_vertex_program1_1 GL_NV_vertex_program2 GL_NV_vertex_program2_option GL_NV_vertex_program3 GL_NV_viewport_array2 GL_NV_viewport_swizzle GL_NVX_conditional_render GL_NV_gpu_multicast GL_NVX_progress_fence GL_NVX_gpu_memory_info GL_NVX_nvenc_interop GL_NV_shader_thread_group GL_NV_s
+hader_thread_shuffle GL_KHR_blend_equation_advanced GL_KHR_blend_equation_advanced_coherent GL_OVR_multiview GL_OVR_multiview2 GL_SGIS_generate_mipmap GL_SGIS_texture_lod GL_SGIX_depth_texture GL_SGIX_shadow GL_SUN_slice_accum
+OPENGL LOG: Creating OpenGL 4.5 graphics device ; Context level  <OpenGL 4.5> ; Context handle -2013065880
+Initialize mono
+Mono path[0] = '/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Managed'
+Mono path[1] = '/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = '/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
+Mono config path = '/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56302
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: /home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: /home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: /home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
+Registered in 0,002708 seconds.
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+[Licensing::Client] Successfully resolved entitlement details
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3,469 seconds
+Domain Reload Profiling: 3871ms
+	BeginReloadAssembly (101ms)
+		CreateAndSetChildDomain (11ms)
+	RebuildCommonClasses (3ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (40ms)
+	LoadAllAssembliesAndSetupDomain (243ms)
+		LoadAssemblies (91ms)
+		TypeCache.Refresh (163ms)
+			TypeCache.ScanAssembly (151ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (3470ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (151ms)
+			ProcessInitializeOnLoadAttributes (78ms)
+			ProcessInitializeOnLoadMethodAttributes (3112ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 74 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@16.0.1 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.animation@899988b542b9)
+    com.unity.2d.aseprite@6.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.psdimporter@15.0.1 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.psdimporter@e02a9153d8d9)
+    com.unity.2d.spriteshape@16.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.1 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.tilemap.extras@9446f3c60919)
+    com.unity.2d.tooling@4.0.1 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.tooling@4e93af4036ee)
+    com.unity.collab-proxy@2.14.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.collab-proxy@ac5a9def1e96)
+    com.unity.ide.rider@3.1.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.ide.rider@570989d4a882)
+    com.unity.ide.visualstudio@2.0.26 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.1 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.inputsystem@2436e68c60c4)
+    com.unity.learn.iet-framework@6.0.7 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.learn.iet-framework@96330db47073)
+    com.unity.services.cloud-build@2.1.1 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.services.cloud-build@a5d06c741c51)
+    com.unity.visualscripting@1.9.13 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.visualscripting@f7fc8a0b602c)
+    com.unity.services.core@1.19.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.services.core@7d9f0969b334)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.settings-manager@2.1.2 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.settings-manager@a15de55d281e)
+    com.unity.2d.common@15.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.common@b779c433ed47)
+    com.unity.searcher@4.9.5 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.sprite@7af11878b137)
+    com.unity.2d.tilemap@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.2d.tilemap@4c6661b4631a)
+    com.unity.render-pipelines.universal@17.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.render-pipelines.universal@4f527981a646)
+    com.unity.test-framework@1.8.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.test-framework@60031fc92218)
+    com.unity.timeline@6.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.timeline@7b3f7ca44a01)
+    com.unity.ugui@2.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.ugui@b049a6c3f734)
+    com.unity.modules.accessibility@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.ext.nunit@508b95ff9afe)
+    com.unity.render-pipelines.core@17.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.render-pipelines.core@6a66989f2795)
+    com.unity.shadergraph@17.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.shadergraph@eae1bed04ba5)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.render-pipelines.universal-config@b1357eef5cd3)
+    com.unity.editorcoroutines@6.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.editorcoroutines@af8abaa9a9d2)
+    com.unity.mathematics@1.4.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.mathematics@9c2fa23d2d82)
+    com.unity.collections@6.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.collections@b093addfda09)
+    com.unity.graph-authoring@1.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.graph-authoring@f8926ccf2c8f)
+    com.unity.burst@2.0.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.burst@c3ed5b778d56)
+    com.unity.test-framework.performance@6.6.0 (location: /home/roman/jindroman 1/Library/PackageCache/com.unity.test-framework.performance@6272f70ed558)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0,00 seconds
+Starting: /home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/BuildPipeline/bee_backend --ipc --defer-dag-verification --dagfile="Library/Bee/2400b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: /home/roman/jindroman 1
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/Facades/System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/NetStandard/Extensions/2.0.0/System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/UnityReferenceAssemblies/unity-4.8-api/System.ComponentModel.Composition.dll" in favor of "/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/NetStandard/compat/2.1.0/shims/netfx/System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s153ms
+[1010/1365  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.14 seconds), 1 items updated, 1365 evaluated
+AssetDatabase: script compilation time: 0,509496s
+Total cache size 265306108
+Total cache size after purge 265306108, took 00:00:00.0849194
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0,730 seconds
+Domain Reload Profiling: 1401ms
+	BeginReloadAssembly (145ms)
+		DisableScriptedObjects (11ms)
+		CreateAndSetChildDomain (46ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (29ms)
+	LoadAllAssembliesAndSetupDomain (484ms)
+		LoadAssemblies (220ms)
+		TypeCache.Refresh (148ms)
+			TypeCache.ScanAssembly (136ms)
+		AnalyzeDomain (57ms)
+			BuildScriptInfoCaches (50ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (731ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (74ms)
+			ProcessInitializeOnLoadAttributes (259ms)
+			ProcessInitializeOnLoadMethodAttributes (172ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (20ms)
+Starting new worker id: 0 with log in /home/roman/jindroman 1/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=94999d53f16fcefa69f21fbbb0deb596): Total: 2.729 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1447 ms
+		Asset DB Callback time: managed=28 ms, native=3 ms
+		Scripting: domain reloads=1, domain reload time=699 ms, compile time=511 ms, other=39 ms
+		Project Asset Count: scripts=1866, non-scripts=3571
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 1
+	InvokePackagesCallback: 4,153ms
+	ApplyChangesToAssetFolders: 0,389ms
+	Scan: 357,239ms
+	Collect global state as custom dependencies: 14,212ms
+	CategorizeScriptCompilationAssets: 64,126ms
+	ProcessAssetsWithTransientArtifactChanges: 62,087ms
+	CategorizeAssets: 54,168ms
+	CompileScripts: 510,636ms
+	ImportOutOfDateAssets: 758,459ms (736,031ms without children)
+		UnloadImportedAssets: 2,318ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0,678ms
+		ImportSchedulerStart: 19,402ms
+	PostProcessAllAssets: 28,551ms
+		MonoPostProcessAllAssets: 28,494ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.765ms
+			SyncVS.PostprocessSyncProject 5.737ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.312ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.188ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.633ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.439ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.375ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.185ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.176ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.131ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.114ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.092ms
+	UnloadStreamsBegin: 2,009ms
+	PersistCurrentRevisions: 0,144ms
+	GenerateScriptTypeHashes: 1,508ms
+	GenerateScriptTypeSerializationHashes: 3,121ms
+	Untracked: 872,110ms
+
+Application.AssetDatabase Initial Refresh End
+AutoLocale: current locale expects 'C' but got 'cs_CZ.UTF-8'/home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/UnityShaderCompiler: /usr/lib/x86_64-linux-gnu/libtinfo.so.6: no version information available (required by /home/roman/Unity/Hub/Editor/6000.6.11f1/Editor/Data/Tools/libdxcompiler.so)
+Launched and connected shader compiler UnityShaderCompiler after 0.02 seconds
+Worker ready: AssetImportWorkerHW0 0
+Scanning for USB devices : 1.475ms
+Initializing Unity extensions:
+UpdateMenuTitleForLanguage: 10
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-jindroman 1
+Unloading 44 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/Game.unity'
+	Deserialize:            11.023 ms
+	Integration:            14.630 ms
+	Integration of assets:  1.546 ms
+	Thread Wait Time:       -0.002 ms
+	Total Operation Time:   27.198 ms
+Unloading 8126 unused Assets / (6.4 MB). Loaded Objects now: 9310.
+Memory consumption went from 258.9 MB to 252.6 MB.
+Total: 8.029440 ms (FindLiveObjects: 0.418470 ms CreateObjectMapping: 0.319364 ms MarkObjects: 4.945908 ms  DeleteObjects: 2.202446 ms)
+
+[LAYOUT] About to load UserSettings/Layouts/default-6000.dwlt, keepMainWindow=False
+Unhandled description string [
+Unhandled description string ]
+GLX Extensions: GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_visual_info GLX_EXT_visual_rating GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGI_swap_control GLX_EXT_swap_control GLX_EXT_buffer_age GLX_ARB_create_context GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_NV_copy_image GLX_NV_copy_buffer GLX_EXT_create_context_es_profile GLX_EXT_create_context_es2_profile GLX_ARB_create_context_no_error GLX_ARB_create_context_robustness GLX_ARB_context_flush_control 
+GLX Extensions: GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_visual_info GLX_EXT_visual_rating GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGI_swap_control GLX_EXT_swap_control GLX_EXT_buffer_age GLX_ARB_create_context GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_NV_copy_image GLX_NV_copy_buffer GLX_EXT_create_context_es_profile GLX_EXT_create_context_es2_profile GLX_ARB_create_context_no_error GLX_ARB_create_context_robustness GLX_ARB_context_flush_control 
+GLX Extensions: GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_visual_info GLX_EXT_visual_rating GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGI_swap_control GLX_EXT_swap_control GLX_EXT_buffer_age GLX_ARB_create_context GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_NV_copy_image GLX_NV_copy_buffer GLX_EXT_create_context_es_profile GLX_EXT_create_context_es2_profile GLX_ARB_create_context_no_error GLX_ARB_create_context_robustness GLX_ARB_context_flush_control 
+GLX Extensions: GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_visual_info GLX_EXT_visual_rating GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGI_swap_control GLX_EXT_swap_control GLX_EXT_buffer_age GLX_ARB_create_context GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_NV_copy_image GLX_NV_copy_buffer GLX_EXT_create_context_es_profile GLX_EXT_create_context_es2_profile GLX_ARB_create_context_no_error GLX_ARB_create_context_robustness GLX_ARB_context_flush_control 
+GLX Extensions: GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_visual_info GLX_EXT_visual_rating GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGI_swap_control GLX_EXT_swap_control GLX_EXT_buffer_age GLX_ARB_create_context GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_NV_copy_image GLX_NV_copy_buffer GLX_EXT_create_context_es_profile GLX_EXT_create_context_es2_profile GLX_ARB_create_context_no_error GLX_ARB_create_context_robustness GLX_ARB_context_flush_control 
+GLX Extensions: GLX_ARB_get_proc_address GLX_ARB_multisample GLX_EXT_visual_info GLX_EXT_visual_rating GLX_SGIX_fbconfig GLX_SGIX_pbuffer GLX_SGI_swap_control GLX_EXT_swap_control GLX_EXT_buffer_age GLX_ARB_create_context GLX_ARB_create_context_profile GLX_ARB_fbconfig_float GLX_EXT_fbconfig_packed_float GLX_EXT_framebuffer_sRGB GLX_NV_copy_image GLX_NV_copy_buffer GLX_EXT_create_context_es_profile GLX_EXT_create_context_es2_profile GLX_ARB_create_context_no_error GLX_ARB_create_context_robustness GLX_ARB_context_flush_control 
+[LAYOUT] About to save layout /home/roman/jindroman 1/UserSettings/Layouts/default-6000.dwlt
+[LAYOUT] About to save layout /home/roman/.config/unity3d/Preferences/Editor-5.x/Layouts/current/default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+Unhandled description string [
+Unhandled description string ]
+Disable old input system
+[Project] Loading completed in 11.180 seconds
+	Project init time: 				9.878 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.117 seconds
+		Asset Database init time: 		0.155 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			3.893 seconds
+		Unity extensions init time: 	0.031 seconds
+		Asset Database refresh time: 	2.735 seconds
+	Scene opening time: 			0.803 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1796320047306,"processId":302,"projectLoad":11.179991627,"projectInit":9.878038571,"templateInit":0.0,"packageManagerInit":0.117176767,"assetDatabaseInit":0.155313319,"globalIlluminationInit":0.003432721,"assembliesLoad":3.893329315,"unityExtensionsInit":0.031306623,"assetDatabaseRefresh":2.735183444,"sceneOpening":0.802505714}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1796320047306,"processId":302,"editorVersion":"6000.6.11f1 (34837772f4f8)","branch":"6000.6/staging","buildType":"Release","platform":"Linux"}
+
+(Unity-6000.6.11f1:302): Gtk-CRITICAL **: 18:47:27.308: gtk_image_get_pixbuf: assertion 'GTK_IS_IMAGE (image)' failed
+Asset Pipeline Refresh (id=33e96442479dcc79f942c0c3975f2b03): Total: 0.185 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=3a958613b8ae641198ff8230360d01e6): Total: 0.072 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+
+(Unity-6000.6.11f1:302): Gtk-CRITICAL **: 18:47:28.607: gtk_image_get_pixbuf: assertion 'GTK_IS_IMAGE (image)' failed
+
+(Unity-6000.6.11f1:302): Gtk-CRITICAL **: 18:47:28.641: gtk_image_get_pixbuf: assertion 'GTK_IS_IMAGE (image)' failed
+Reloading assemblies due to reload request.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+
+(Unity-6000.6.11f1:302): Gtk-CRITICAL **: 18:47:29.235: gtk_image_get_pixbuf: assertion 'GTK_IS_IMAGE (image)' failed
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for LinuxStandalone target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Unhandled description string [
+Unhandled description string ]
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+Unhandled description string [
+Unhandled description string ]
+- Finished resetting the current domain, in  1.295 seconds
+Domain Reload Profiling: 1889ms
+	BeginReloadAssembly (385ms)
+		DisableScriptedObjects (88ms)
+		CreateAndSetChildDomain (193ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (32ms)
+	LoadAllAssembliesAndSetupDomain (163ms)
+		LoadAssemblies (67ms)
+		TypeCache.Refresh (6ms)
+		AnalyzeDomain (19ms)
+			ResolveRequiredComponents (17ms)
+	FinalizeReload (1296ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (181ms)
+			ProcessInitializeOnLoadAttributes (269ms)
+			ProcessInitializeOnLoadMethodAttributes (79ms)
+		AwakeInstancesAfterBackupRestoration (412ms)
+No restricted APIs configured; Validation skipped.
+Checking 19 assemblies for restricted APIs found 0 usage(s) in 2 ms
+
+Asset Pipeline Refresh (id=764afb14d0b1be4dd95af8acffb2e803): Total: 3.032 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1612 ms
+		Asset DB Callback time: managed=654 ms, native=152 ms
+		Scripting: domain reloads=1, domain reload time=611 ms, compile time=1 ms, other=0 ms
+		Project Asset Count: scripts=1866, non-scripts=3571
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 0.241ms
+	ApplyChangesToAssetFolders: 0.202ms
+	Collect global state as custom dependencies: 1.692ms
+	ProcessAssetsWithTransientArtifactChanges: 144.442ms
+	CategorizeAssets: 54.548ms
+	CompileScripts: 1.055ms
+	ImportOutOfDateAssets: 1302.895ms (1300.201ms without children)
+		CollectScriptTypesHashes: 1.182ms
+		ReloadNativeAssets: 0.733ms
+		UnloadImportedAssets: 1.114ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.606ms
+		ImportSchedulerStart: 0.224ms
+	PostProcessAllAssets: 801.782ms
+		AssemblyValidation.PostprocessAllAssets 16.687ms
+		PostprocessAssetsUpdateCachedIcon 16.112ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 16.028ms
+		PostProcessCallbackCreateDeferredMaterials 15.216ms
+		ShaderAssetModifiedCallback 8.765ms
+		ComputeShaderImportPostprocess 8.620ms
+		RaytracingShaderImportPostprocess 8.252ms
+		SpeedTreeImporter.PostprocessAllAssets 6.964ms
+		BlockShaderImporter.PostprocessAllAssets 2.894ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 2.812ms
+		XRBuildSystem.XRAssetImported 0.419ms
+		MonoPostProcessAllAssets: 652.707ms
+			SyncVS.PostprocessSyncProject 196.481ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 147.504ms
+			AssetPostprocessor.OnPostprocessAllAssets 55.766ms
+			PostProcessor.OnPostprocessAllAssets 36.771ms
+			MaterialPostprocessor.OnPostprocessAllAssets 30.567ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 26.812ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 26.337ms
+			AssetChangedListener.OnPostprocessAllAssets 23.016ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 17.769ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 16.187ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 12.953ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.855ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 4.022ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.620ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.203ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.174ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.605ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.529ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.409ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.377ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.368ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.356ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.292ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.274ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.236ms
+			AssetProcessor.OnPostprocessAllAssets 0.210ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.206ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.202ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.199ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.173ms
+			AssetEvents.OnPostprocessAllAssets 0.142ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.140ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.116ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.109ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.097ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.091ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.084ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.079ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.068ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.055ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.054ms
+	PostAssetChangesProfiler: 5.065ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.198ms
+	UnloadStreamsBegin: 1.217ms
+	PersistCurrentRevisions: 0.134ms
+	GenerateScriptTypeHashes: 2.796ms
+	GenerateScriptTypeSerializationHashes: 5.173ms
+	Untracked: 716.865ms
+
+Created GICache directory at /home/roman/.var/app/com.unity.UnityHub/cache/unity3d/GiCache. Took: 0.003s, timestamps: [11.388 - 11.391]
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "2BaCNyew"... (expires: 2026-12-03T19:09:06Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Unhandled description string [
+Unhandled description string ]
+Starting new worker id: 1 with log in /home/roman/jindroman 1/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 49757d9e69f214a659a1e5221912d21c - Path: Packages/com.unity.services.core/Runtime/Device/UserIdProviders/IUserIdentifierProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b613f205f442bca1416bfe1a7d2078ed') in 0.067290832 seconds
+Starting new worker id: 2 with log in /home/roman/jindroman 1/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: 71648f2c67f4c40cda4f186ea8e4e62c - Path: Packages/com.unity.services.core/Editor/Core/UserRoleManagement/UserRoleHandler.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2fd12ac1998baf8ac026e44bc0eec206') in 0.012022254 seconds
+[Worker0] Imported GUID: 3549afe81253142aebec7276b78bca78 - Path: Packages/com.unity.services.core/Editor/Core/Releases/Client/Models/TagGroup.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '30510ca871557148c41d399c32b295f3') in 0.010076776 seconds
+[Worker0] Imported GUID: 0d4d34a31c334cf0922987deca860032 - Path: Packages/com.unity.services.core/Runtime/Releases - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b02b55a344ae829bf1b9684d6492e58c') in 0.012699801 seconds
+[Worker0] Imported GUID: a48c00d9520247ac828ef6eca0670d2a - Path: Packages/com.unity.services.core/Editor/Core/Environments/EnvironmentDashboardUrlResolver.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f61b2677c03d5b1acb4e87e9b4d7f96a') in 0.01056466 seconds
+[Worker0] Imported GUID: 228d86f87fd34463dbca1c0e9c0d00b9 - Path: Packages/com.unity.services.core/Editor/Core/Releases/Client/Models/ReleasePointerResponse.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '64bbaaa845e9ab424e265e7d45514e60') in 0.009968281 seconds
+[Worker0] Imported GUID: 604f0c1828ca42c18067cf6b154b6331 - Path: Packages/com.unity.services.core/Editor/Core/Networking/InvalidJwtException.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3b7e7fd6fc01e208bbc5925a94194e74') in 0.01032523 seconds
+[Worker0] Imported GUID: d30387cc0bff00b45b7e52fc7d794046 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Vivox/IVivox.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '95f97aaf36a94ca18d946beaad95a357') in 0.010513863 seconds
+[Worker0] Imported GUID: 59b8722bd880047babf5618cf2d390dd - Path: Packages/com.unity.services.core/Editor/Core/Releases/Client/Apis/TagsApi.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '710bafe88b6ea683ab9dcfec5d79603f') in 0.010420395 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: ebe4630c4fee24fa99c02c62897bfcb9 - Path: Packages/com.unity.services.core/Editor/Core/EditorGameService/USS/ServicesProjectSettingsLight.uss - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '25e5764c278ab1136657f1e81d56d035') in 0.039831023 seconds
+[Worker0] Imported GUID: 4077802dea91b4b6d878b48b4160bd81 - Path: Packages/com.unity.services.core/Runtime/Configuration/Unity.Services.Core.Configuration.asmdef - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '09bc6df036f53536f5b6db182b649d87') in 0.010598772 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 4b167fb836933974a9ab0b380bec5b98 - Path: Packages/com.unity.services.core/Editor/Core/ProjectBindRedirect/USS/ProjectBindRedirectPopupDark.uss - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '981647b1e4618e23de8b5b8a1a38d403') in 0.012093554 seconds
+[Worker0] Imported GUID: 25817525973c443a8af59ddd3933b035 - Path: Packages/com.unity.services.core/Editor/Core/Environments/UI/Assets/EnvironmentDropdown.uxml - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ced1aa3343f18a3d534920767d95558d') in 0.057127244 seconds
+[Worker0] Imported GUID: 754a4177129a047e78b5c9007c36832c - Path: Packages/com.unity.services.core/Editor/Core/AssemblyInfo.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0b13381b6029a06e70ca9fc0eb3af1ae') in 0.009827945 seconds
+[Worker0] Imported GUID: 24efe08f95549ab4699df4c1b55703e5 - Path: Packages/com.unity.nuget.newtonsoft-json/LICENSE.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'aebd39dff26118edad545c56b6efb8ae') in 0.011100923 seconds
+[Worker0] Imported GUID: 1073c0628ca3461eb672657cff8b1955 - Path: Packages/com.unity.services.core/Editor/Core/ProjectStateManagement/IProjectStateHelper.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'af44d5d2092163d4429cbefa8df48788') in 0.011053944 seconds
+[Worker0] Imported GUID: 45a8391028b654c9da024530f58b9c2d - Path: Packages/com.unity.services.core/Runtime/Device/EngineInstallationId.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '17d7f84947e479524e92f902ee47929d') in 0.009639571 seconds
+[Worker0] Imported GUID: b8f7d0d8648483146b39b46719854c62 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Registry/HashExceptions.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0f09bd24a9add8628c824ecc055d8708') in 0.009589673 seconds
+[Worker0] Imported GUID: d1aaa2c8d018a423bbcabba266db7cc4 - Path: Packages/com.unity.services.core/Editor/Core/Shared/DependencyInversion/IServiceFactory.Gen.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bed5de7eb2917a7c36ac4b995122b4d0') in 0.009843205 seconds
+[Worker0] Imported GUID: a1362fda97b674d048363b7d7fccf70a - Path: Packages/com.unity.services.core/Editor/Core/Releases/Client/Http/IsolatedJsonConvert.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '81e25dd4ea3228b99b356f1f4d6fe42e') in 0.010718898 seconds
+[Worker0] Imported GUID: 82f8d759ea41b46549f0c3a2d4165ec6 - Path: Packages/com.unity.services.core/Runtime/Core.Internal - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6c52eb66058f167e70c08072d3759136') in 0.009722842 seconds
+[Worker0] Imported GUID: 9077f672dce4c48b6ba1b81bc1037196 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Registry/DependencyTree.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4df511a9be1cb506cd6c424b24483f31') in 0.009746733 seconds
+[Worker0] Imported GUID: f1e9a1a5e34f647de97d96d9b2641207 - Path: Packages/com.unity.services.core/Editor/Core/Shared/EditorUtils/AssemblyInfo.Gen.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '735cd738c10e83a770edec61c6dec950') in 0.009676736 seconds
+[Worker0] Imported GUID: 3c94fbff53e9279997dad2690b723335 - Path: Packages/com.unity.services.cloud-build - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f9d034ea55d6daa46c23ee5583aee4e2') in 0.009709325 seconds
+[Worker0] Imported GUID: 5deae79dc61e94367a9254f488f5b89a - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Registry/MissingComponent.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cc1b19d1d16ec23faf900044d9564a00') in 0.009513027 seconds
+[Worker0] Imported GUID: 0b717c01fb2904de1bd971d517f26c29 - Path: Packages/com.unity.services.core/Runtime/Registration/Unity.Services.Core.Registration.api - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2b283764f087c9fb9bac5b01eac45dea') in 0.009754123 seconds
+[Worker0] Imported GUID: b8e559f165188eb45956491215ec4108 - Path: Packages/com.unity.services.core/Runtime/Threading/AssemblyInfo.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8b1281f5785cbf3de4208409414cd90c') in 0.009784241 seconds
+[Worker0] Imported GUID: a1ee07fd37bf943e898438344b687120 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Telemetry/IMetrics.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd16a3a152a6da79118a9148203848394') in 0.009517022 seconds
+[Worker0] Imported GUID: 345b801751f744c9ab4a80993d382ca8 - Path: Packages/com.unity.services.cloud-build/Editor/UXML/HistoryCells - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5f31408b5731de1429068ca1fd402fca') in 0.009854694 seconds
+[Worker0] Imported GUID: f62fe0a0effb24c91b173c53b20a6a6c - Path: Packages/com.unity.services.core/Editor/Core/Releases/ReleaseClientFactory.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '12d406f8f778ae95052a39a36cfe82de') in 0.009575788 seconds
+[Worker0] Imported GUID: bd7e6274acbab4651a963ac09daf6dd8 - Path: Packages/com.unity.services.cloud-build/CHANGELOG.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9d9331b33a6b18c50c1f35084a4b6455') in 0.010043202 seconds
+[Worker0] Imported GUID: a79f1b58272546b686d66bf708ad7adb - Path: Packages/com.unity.services.cloud-build/Editor/BuildAutomation.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8f5159806b2e64932d74e09dd3d18478') in 0.010254276 seconds
+[Worker0] Imported GUID: 973daa486f51c45fab6cbd0a82a6dec7 - Path: Packages/com.unity.services.core/Runtime/Environments/Unity.Services.Core.Environments.api - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '66af4757ad67f131ab7f3d49fe1007eb') in 0.010339729 seconds
+[Worker0] Imported GUID: 8408aeb5b11d54a55914b8fb72aa9ee1 - Path: Packages/com.unity.services.core/Editor/Core/Shared/Infrastructure/Threading - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '46bb39d77f0a8698c9b7503479ef11fa') in 0.00990103 seconds
+[Worker0] Imported GUID: 16b8ddc876eddc643a2febc0a4c44823 - Path: Packages/com.unity.services.core/Editor/Core/Status/StatusService.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '44cc9682df1c54794f183e61bef3ff0f') in 0.010137853 seconds
+[Worker0] Imported GUID: c8f15537a1ce54d2cb26811d0da5627a - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Authentication - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a87858c49de7c5b1d462f2d339a14b80') in 0.00942582 seconds
+[Worker0] Imported GUID: 64d1febe16e70491e9b6b08c14aad487 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Logging/CoreLogger.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4d4bfeea1b78f45a0a875765bdbd258b') in 0.009999667 seconds
+[Worker0] Imported GUID: 66ea83ece2a7d4afe8d64a1417e4fd6f - Path: Packages/com.unity.services.core/Editor/Core/Releases/Client/Http/Responses.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3e2a528bc7bbb082724c225565378cee') in 0.009818472 seconds
+[Worker0] Imported GUID: 5175a4835886b48d9a13f37b6773b0a0 - Path: Packages/com.unity.services.core/Editor/Core/Releases/Client/Models/DeleteTagGroupResponse.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c581334f1e282df616153a3a822b7941') in 0.009879781 seconds
+[Worker0] Imported GUID: 094042d60777f460bb9ac485696cd05c - Path: Packages/com.unity.services.core/Editor/Core/Releases/BuildProfiles - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3e68b9ca40da99f82af7b711967ce106') in 0.010324567 seconds
+[Worker0] Imported GUID: 777d170b02433aa45bcd8b76fed20249 - Path: Packages/com.unity.services.core/Runtime/Networking - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '580aa2dd8558cc29573876ae57295d8c') in 0.009426729 seconds
+[Worker0] Imported GUID: c1df5f08648744a8a1247b4f31570169 - Path: Packages/com.unity.services.core/Editor/Core/Environments/Save/IEnvironmentSaveSystem.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '535c3096207333269aed5b7b6e074430') in 0.009901209 seconds
+[Worker0] Imported GUID: 1978478d5dedf4c0bbc8a8ac97566699 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/AsyncOperation/AsyncOperation.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2073d9d1bf5f675ab79f4ecb13774132') in 0.009790539 seconds
+[Worker0] Imported GUID: 30648dc766559254d8ef3209219478ab - Path: Packages/com.unity.services.core/Runtime/Telemetry/Diagnotstics/DisabledDiagnostics.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd581aeeb4c4be718dc45050f9b74d099') in 0.009515112 seconds
+[Worker0] Imported GUID: 6dd1d833aa21340a0b572f70c1d0ea22 - Path: Packages/com.unity.services.core/Runtime/Configuration - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c24394560427e71fa580426c03cff72f') in 0.009636634 seconds
+[Worker0] Imported GUID: 7d6201bd8c7c44149b361b3df0426ba2 - Path: Packages/com.unity.services.core/Editor/Core/Telemetry/PackageConfig.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '352e2e7a54e7f47b360f800268ef7023') in 0.009684025 seconds
+[Worker0] Imported GUID: 99ef0537e3a64f2a9d41d9de53451790 - Path: Packages/com.unity.services.core/Editor/Core/UiHelpers/Images - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '662363c04f3c0fc351e2b64b2c90bcd4') in 0.009504919 seconds
+[Worker0] Imported GUID: 424c109c039b23a469d7e72a2a76e122 - Path: Packages/com.unity.services.core/Runtime/Threading/Unity.Services.Core.Threading.asmdef - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f17d561d9ac8dffd720c87acd31616e9') in 0.01038499 seconds
+[Worker0] Imported GUID: fc2ccbdfc9a3458198173d731b5271ec - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Registry/PackageInitializationInfo.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a23f3b5741907198342522ea2a43b8a3') in 0.009348582 seconds
+[Worker0] Imported GUID: 24b38a646859243c4a35b882459da8a9 - Path: Packages/com.unity.services.core/Editor/Core/Unity.Services.Core.Editor.api - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8b3de7ca5c02926d190aaf600581f044') in 0.010590756 seconds
+[Worker0] Imported GUID: faf4a0a80610544208a483c5b11fad2b - Path: Packages/com.unity.services.core/Editor/Core/Networking/ITokenExchangeUrls.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'aa2f92113087f621286c6ad93578c3bc') in 0.010194809 seconds
+[Worker0] Imported GUID: 4f2e6d0ab1a754839a258e070611eedd - Path: Packages/com.unity.services.core/Editor/Core/Environments/Client/ErrorMitigation - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '177c8ab7bfba692a544c8d730e46f62e') in 0.012756496 seconds
+[Worker0] Imported GUID: 5ce7acb68acc3422cabbabad94e11a62 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Utils - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6e5d802293fc357e9eb40020230b963f') in 0.009927939 seconds
+[Worker0] Imported GUID: 4002c4a9fbda3480eb95944a3d3a62de - Path: Packages/com.unity.services.core/Editor/Core - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '84c00b78419155022da411029d969d68') in 0.01004912 seconds
+[Worker0] Imported GUID: d91c06138f45d4ced92a6b23acc172b1 - Path: Packages/com.unity.services.core/Editor/Core/Environments/Client/Http - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6cf459fa422f40829b2a622671d95804') in 0.009858362 seconds
+[Worker0] Imported GUID: 8d604a38d81640f987c84116ef96cb21 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Authentication/ITargetingContext.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8e73676b903184b951cba9f66bc10bcd') in 0.009969268 seconds
+UPID Received '033912e5-87fe-4fc2-8b77-deb5e7cb697b'.
+[Worker0] Imported GUID: c3ea97ea17d794d399434834be23ac62 - Path: Packages/com.unity.services.core/Editor/Core/ProjectBindRedirect/UXML/ProjectBindRedirectContent.uxml - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd26d26fc30dbc802c58d684b46353c26') in 0.015056894 seconds
+[Worker0] Imported GUID: 53527dfd9d2aa49d4b9b0e2e1c2a1788 - Path: Packages/com.unity.services.core/Editor/Core/Releases/Client/Configuration - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8ce411de1c8a887798ad0ccb0f539760') in 0.010055988 seconds
+[Worker0] Imported GUID: 368c9397c0c824135971fff9f031ce88 - Path: Packages/com.unity.services.core/Editor/Core/Shared/Infrastructure/IO - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '62567c613607ff879692be4bbb058115') in 0.009846332 seconds
+[Worker0] Imported GUID: c9f4abaf08a6b44939f7cfe10db6fda6 - Path: Packages/com.unity.services.core/Editor/Core/Shared/UI/ModelBinding.Gen.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1b1f9bf7d097879ce635b5a17998c7fb') in 0.009944849 seconds
+[Worker0] Imported GUID: c241d201fc37df94f88d16af9c8a1a05 - Path: Packages/com.unity.services.core/Runtime/Core/ServiceObserver.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8685c1dce4940e6d71c7e9fd6657be9f') in 0.009686794 seconds
+[Worker0] Imported GUID: 0d41728ad423e904cb4aa8ee699c4e42 - Path: Packages/com.unity.services.core/LICENSE.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '600a5835b7a3781889ad2f9328f0fea4') in 0.009544867 seconds
+[Worker0] Imported GUID: a127ad594a2674977afd86869361d480 - Path: Packages/com.unity.services.cloud-build/Icons/build_restarted.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd9bc4bfbe6a81eeb91cfbe3e42b55ff0') in 0.032104841 seconds
+[Worker0] Imported GUID: ae7633dffe64d4dbd8d058a0e330bdad - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Registry/CircularDependencyException.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e7b992579054e7a85ff8ca126e6271db') in 0.009877108 seconds
+[Worker0] Imported GUID: b77daad429a8d427084daf2d73df3a9b - Path: Packages/com.unity.services.cloud-build/LICENSE.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bdc3bf865297b313d5fe5fdc6e910a7d') in 0.010439381 seconds
+[Worker0] Imported GUID: c3788e7e3e2e94c38a2deace1fee410e - Path: Packages/com.unity.services.core/Runtime/Device/InstallationId.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4e3c4c1d7145e1525f1c0313b4df214c') in 0.009654949 seconds
+[Worker0] Imported GUID: 4c80f8b0153d149c29db7dd83c7ecd9a - Path: Packages/com.unity.services.core/Editor/Core/Shared/DependencyInversion/TypeAlreadyRegisteredException.Gen.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '549cb59974e2f682a9ba6a882120feb8') in 0.009498481 seconds
+[Worker0] Imported GUID: 440bde90440b54470958447df7539b65 - Path: Packages/com.unity.services.core/Editor/Core/Releases/IReleaseProvider.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '68710fb7fc4b31167fc8b460cbbafad3') in 0.009899292 seconds
+[Worker0] Imported GUID: 560dda45fb9293949aa636b3e2a92807 - Path: Packages/com.unity.services.core/Runtime/Telemetry/AssemblyInfo.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8a1a299f35c989a26cce5c51648bc62a') in 0.009795859 seconds
+[Worker0] Imported GUID: 9ba8832336df045fca38ac55a6b587f0 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Environments/IEnvironments.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '24b3eacde4bec8f1dc61ef911ba4de38') in 0.009930888 seconds
+[Worker0] Imported GUID: 0fdf980a065edb64d9acee85c4004c3b - Path: Packages/com.unity.services.core/Editor/Core/Status/StatusWindow.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd59448ec5b1f35735a6e226226dd0b2e') in 0.010134191 seconds
+[Worker0] Imported GUID: e5f6071829304152637d8e9f01234567 - Path: Packages/com.unity.services.core/Editor/Core/Releases/UI/Assets/ReleaseDropdown.uxml - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7c0156f8c2f36f5f847bd913559e7d9c') in 0.013374381 seconds
+[Worker0] Imported GUID: 33e7a901e7ac1483fa2833663d2357a8 - Path: Packages/com.unity.services.cloud-build/Icons/build_success.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '00342c265bba2ca58d757b3592d2c780') in 0.010823371 seconds
+[Worker0] Imported GUID: 42f9a77f3e0e459fb7fc63c636dba57e - Path: Packages/com.unity.services.core/Editor/Core/UiHelpers/OfflineUiHelper.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '46e937c989e491ff2bb0e3d0e8a6e668') in 0.009979402 seconds
+[Worker0] Imported GUID: f35a5b2933eb87b44869fb793b853ab5 - Path: Packages/com.unity.services.core/Runtime/Telemetry/Metrics - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '56ac76d6268b4dbff655393c2cd9c471') in 0.010179901 seconds
+[Worker0] Imported GUID: 97c8f9e2402f145e0931e7786fc55e8a - Path: Packages/com.unity.services.cloud-build/Editor/Unity.Services.CloudBuild.Editor.asmdef - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bce394e35f39c1c7145973998fbd6f80') in 0.009931181 seconds
+[Worker0] Imported GUID: cdc4ee70299e74aba975054ebe4d3432 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Telemetry - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '97ca1b4dc7f081d267ba31201c4b6e9a') in 0.009517321 seconds
+[Worker0] Imported GUID: 20244f31f40f9c112bccd177c8634b4e - Path: Packages/com.unity.services.core/Editor/Core/Environments/Client/Http/IsolatedJsonConvert.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '39582c02f7dd1b29e4aaa4f7788c40f0') in 0.010226981 seconds
+[Worker0] Imported GUID: c322cfeea9a20cf4ba4aa4fe620d3745 - Path: Packages/com.unity.services.core/Editor/Core/Utils/OrganizationHandler - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '14bbc364dc4c832120b856392ee29354') in 0.010365194 seconds
+[Worker0] Imported GUID: ec981a269e944962abfaaa51f49f4b54 - Path: Packages/com.unity.services.core/Cli/EnvironmentEditorCliCommands.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd1babd9fe48e7b0e6251caee0dfa2ce0') in 0.01003875 seconds
+[Worker0] Imported GUID: f637fc8d11c022942833496d32ff8f9b - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Telemetry/IMetricsFactory.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'dd148e829bd1c415061eae2834c7bf9c') in 0.00941083 seconds
+[Worker0] Imported GUID: 8bc3494ea9e548e099a2bb941ad9ddee - Path: Packages/com.unity.services.core/Editor/Core/ProjectStateManagement - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e5c8d55a19ff2a7993cbbd63a547c5ba') in 0.00955289 seconds
+[Worker0] Imported GUID: d52fc50de5fd24b4e84566bc8a9c1b3b - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Registry/PackageRegistry/LockedPackageRegistry.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0e8600c60d4249be99b632dc71045122') in 0.009369327 seconds
+[Worker0] Imported GUID: bf8f2b8e3bc44b35aab99205aabf641b - Path: Packages/com.unity.services.core/Editor/Core/EditorGameService/EditorGameServiceRemoteConfiguration.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '052a8d39ffe85009b68cd975e240c132') in 0.009473263 seconds
+[Worker0] Imported GUID: ef7fcc1a349fcfd4eb60ca422145e7d2 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Telemetry/IDiagnosticsFactory.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c9454a1c09b8b9caf5d5a4b19f983eb4') in 0.009522645 seconds
+[Worker0] Imported GUID: 8aebbb7ccff5845b18681b4819457d83 - Path: Packages/com.unity.services.core/Runtime/Core/Initialization/ServicesInitializationException.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a53a696cd0224fe0343d659bf2e05f1d') in 0.009383135 seconds
+[Worker0] Imported GUID: 03476828a39df494a93e9eb8c807484e - Path: Packages/com.unity.services.core/Runtime/Core.Internal/UnityServicesEditorInitializer.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '67f29bbdc542cf8aa70076bb534b7d71') in 0.009607993 seconds
+[Worker0] Imported GUID: f062e98fc9ade4f4faa8759ddbf79a98 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Networking/HttpResponse.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6e3544b9bfca0404f3683a1ac5e80de1') in 0.00956207 seconds
+[Worker0] Imported GUID: 5f53bfe242dd84ea1975e05f5a30c390 - Path: Packages/com.unity.services.core/Editor/Core/UiHelpers/UXML/Offline.uxml - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '879803ce5f554c8c5a7ee96daf51de26') in 0.01194062 seconds
+[Worker0] Imported GUID: 15ee81abac09c42d9bef6148030cc0b1 - Path: Packages/com.unity.services.core/Editor/Core/Shared/DependencyInversion/DependencyNotFoundException.Gen.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '212eb2b17bf35633271391646c248c2f') in 0.009645474 seconds
+[Worker0] Imported GUID: 1431c9d01279f4808a07dda4a14eabb3 - Path: Packages/com.unity.services.core/Editor/Core/Shared/Infrastructure/Collections/ReadOnlyObservableCollection.Gen.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd6b062c8b1a7f84dcb3489b02ec5b02f') in 0.009692213 seconds
+[Worker0] Imported GUID: a54a67ed0cd9c4a00913d325490a466b - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Registry/CoreRegistry.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c1d2569d02d90afa95c2fb0c7ce56869') in 0.009643154 seconds
+[Worker0] Imported GUID: f240a8865faf4b84bb04a91809f52b73 - Path: Packages/com.unity.services.core/Editor/Core/Status/StatusInitializer.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e91297b3ad230d0921ca91b87acf39ab') in 0.009443617 seconds
+[Worker0] Imported GUID: 39aaed770c8974f1094c0cfba7b3d277 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Scheduler/IActionScheduler.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c2e750dd03fa1b6fb546f7bc336b1ce9') in 0.009734533 seconds
+[Worker0] Imported GUID: 22367c11f37f494081a621ce21c6964b - Path: Packages/com.unity.services.cloud-build/Editor/CloudBuildApiClient.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5809155d21410d6cd09cf1cfb693ba59') in 0.009376728 seconds
+[Worker0] Imported GUID: bd40d4e7b0caa413181d77211ac8ba73 - Path: Packages/com.unity.services.core/Editor/Core/Environments/Client/Models/UnityUserOrganizationsV1.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b47254f61cb4049bb83bc825774aad7d') in 0.00933957 seconds
+[Worker0] Imported GUID: 06a13106669b4df283a9a95511170817 - Path: Packages/com.unity.services.core/Editor/Core/ProjectBindRedirect/ProjectBindRedirectUiConstants.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0dd9764e9372bfdaa140f05940a24d3f') in 0.009585372 seconds
+[Worker0] Imported GUID: 3eaf2948647a0473b97292a1213cb455 - Path: Packages/com.unity.services.core/Editor/Core/Environments/UI/EnvironmentView.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1071bf748cefc7aeebc010d79c2f29e6') in 0.0094373 seconds
+[Worker0] Imported GUID: 9db1c1b008f772e4394fa51db93b1546 - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Registry/ComponentRegistry/IComponentRegistry.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7db8cb3b195a2db37a209e53dc1abc3f') in 0.009504993 seconds
+[Worker0] Imported GUID: 7bd08cd6925a429f92642c0e73a7daf2 - Path: Packages/com.unity.services.core/Editor/Core/ProjectBindRedirect/ProjectBindRedirectPopupUI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '489882da4812852a6532efc2b60a0a39') in 0.009568887 seconds
+[Worker0] Imported GUID: bfd743ae33394444da25ad34d8e5a595 - Path: Packages/com.unity.services.core/Editor/Core/Shared/DependencyInversion - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2d3bd4a2ee55579f37d5c2a03d8c12e3') in 0.009499964 seconds
+[Worker0] Imported GUID: f5d7186a4ae434942afddf441cccaa67 - Path: Packages/com.unity.services.core/Runtime/Configuration/StreamingAssetsConfigurationLoader.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '33cb7874485db9c96e77a907aa2aaa6b') in 0.009917423 seconds
+[Worker0] Imported GUID: 42a0b66a9be7b4cf589ea1f73e59d3a3 - Path: Packages/com.unity.services.core/Editor/Core/Environments/UI/Assets/EnvironmentDropdown.uss - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '28ebdf6b0b82f301887299dd5fe3017e') in 0.012064703 seconds
+[Worker0] Imported GUID: 3b15071fc9be4c9db9b310d366c34136 - Path: Packages/com.unity.services.core/Editor/Core/Configuration/ProjectConfigurationBuilderHelper.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '359f2e569c38a06a1a11ac21a6eb374a') in 0.010483949 seconds
+[Worker0] Imported GUID: c7fcd0b25211b4456841ec71fd8a103c - Path: Packages/com.unity.services.core/Runtime/Core.Internal/Components/Configuration - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '52a1b42f612bdd7581a31d0bbedf4709') in 0.011485121 seconds
+[Worker0] Imported GUID: 614c328814c3e4cb89d08dcc15048513 - Path: Packages/com.unity.services.core/Runtime/Device/Unity.Services.Core.Device.asmdef - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd313dfd8c2abc9a07cca498f9530b0fc') in 0.010882558 seconds
+Worker ready: AssetImportWorkerHW1 1
+Worker ready: AssetImportWorkerHW2 2
+MonoPathRemapper: Attempts to remap: 85934; Successful remaps: 26296
+Serialized file version minimum: 23, current 23
+[LAYOUT] About to save layout /home/roman/jindroman 1/UserSettings/Layouts/default-6000.dwlt
+[LAYOUT] About to save layout /home/roman/.config/unity3d/Preferences/Editor-5.x/Layouts/current/default-6000.dwlt
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Asset Pipeline Refresh (id=c4e10b5de5284619bae432d0f3c7f2e6): Total: 0.018 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-roman-1.19.0-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-roman-1.19.0 channel disconnected successfully.
+Shut down UDS service system complete
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+AcceleratorClientConnectionCallback - disconnected - :0
